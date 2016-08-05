@@ -1,9 +1,13 @@
 ### 36.查询订单物流
 
-```bash
-http://www.cft.so/api/1/getOrderLogisticInfo.php?ak=Y2Z0X3dlY2hhdDA1&sn=09888KivnCiFCNGl5xB-TXQ7NisT-GHrj6TYvXCjUGSNZS3oWADFv-aLGUViCXTjlpGWsrk=
+ 对应页面：logistics.html
+  
+
+> http://www.cft.so/api/1/getOrderLogisticInfo.php?ak=Y2Z0X3dlY2hhdDA1&sn=09888KivnCiFCNGl5xB-TXQ7NisT-GHrj6TYvXCjUGSNZS3oWADFv-aLGUViCXTjlpGWsrk=
 id=190985
 
+
+```bash
 {
     "status": 0,
     "message": "OK",
